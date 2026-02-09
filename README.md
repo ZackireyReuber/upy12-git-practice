@@ -1,3 +1,3 @@
 Zack
-Playing video games
-
+Playing lots of video games
+Learn git, this is hard.
